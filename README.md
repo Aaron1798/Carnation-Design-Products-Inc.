@@ -1,7 +1,7 @@
 # Carnation-Design-Products-Inc.
 This is a website I was hired to make for a local fabrication business as freelance web designer. 
 
-![Kent State Airport Screenshot/GIF](https://media.licdn.com/dms/image/v2/D562DAQEnlfUXrmXizQ/profile-treasury-image-shrink_160_160/B56Zpe1j55JkAk-/0/1762527692304?e=1764615600&v=beta&t=sELLgdvk5rOSkSD_jlwTD8dRzVH77tzqjmd4cXB3MpA)
+[https://aaronsimeone.netlify.app/Projects/CDP.png]
 
 
 **Live Demo:** [https://www.carnationdesignproducts.com/]
